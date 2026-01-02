@@ -1,0 +1,1 @@
+A hand gesture recognition model is developed to identify and classify different hand gestures from image or video data. The system enables intuitive human–computer interaction by translating gestures into commands, supporting gesture-based control for interactive and smart applications.
